@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Heart of Darkness",
+  "system": "PS1",
+  "type": "recomp",
+  "toolchain": "psxrecomp",
+  "status": "exploring",
+  "project": "heart-of-darkness-recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00696"
+  }
+}

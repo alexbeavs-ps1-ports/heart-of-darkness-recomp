@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Heart of Darkness"
+id = "SLUS-00696"
+players = 1
+exe = "disc/SLUS_006.96"
+disc = "disc/Heart of Darkness (USA) (Disc 1).cue"
+discs = ["disc/Heart of Darkness (USA) (Disc 1).cue", "disc/Heart of Darkness (USA) (Disc 2).cue"]
+disc_serials = ["SLUS-00696", "SLUS-00741"]
+load_address = "0x80010000"
+entry_pc = "0x8005BC8C"
+text_size = "0x00078800"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Heart of Darkness (USA) (Disc 1).bin"
+cue_name = "Heart of Darkness (USA) (Disc 1).cue"
+boot_exe = "SLUS_006.96"
+known_sizes = [576879744]
+known_md5 = [
+  "b436c38977924755b3cc29c45af20204",
+]
+known_sha1 = [
+  "f63c1f4d3afa0fc6bef12a1f5a911b71261cbee9",
+]
+known_crc32 = [
+  "2710ecd3",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH1001.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Heart of Darkness Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "89ab8ea041c4fd872b64515465008fa041e525410e271926b7df65d9e950378d"

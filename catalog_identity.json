@@ -1,0 +1,75 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Heart of Darkness",
+    "id": "SLUS-00696",
+    "boot_exe": "SLUS_006.96"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "USA",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Heart of Darkness (USA) (Disc 1).cue",
+    "bin_name": "Heart of Darkness (USA) (Disc 1).bin",
+    "track_counts": [
+      1,
+      1
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 576879744,
+      "md5": "b436c38977924755b3cc29c45af20204",
+      "sha1": "f63c1f4d3afa0fc6bef12a1f5a911b71261cbee9",
+      "crc32": "2710ecd3"
+    },
+    "disc_fp": "89ab8ea041c4fd872b64515465008fa041e525410e271926b7df65d9e950378d",
+    "discs": [
+      {
+        "index": 1,
+        "cue_name": "Heart of Darkness (USA) (Disc 1).cue",
+        "bin_name": "Heart of Darkness (USA) (Disc 1).bin",
+        "size": 576879744,
+        "md5": "b436c38977924755b3cc29c45af20204",
+        "sha1": "f63c1f4d3afa0fc6bef12a1f5a911b71261cbee9",
+        "crc32": "2710ecd3",
+        "track_count": 1,
+        "serial": "SLUS-00696",
+        "disc_fp": "89ab8ea041c4fd872b64515465008fa041e525410e271926b7df65d9e950378d"
+      },
+      {
+        "index": 2,
+        "cue_name": "Heart of Darkness (USA) (Disc 2).cue",
+        "bin_name": "Heart of Darkness (USA) (Disc 2).bin",
+        "size": 691664400,
+        "md5": "6144d1d79507f3fb66ecfc9849ebc8ad",
+        "sha1": "02eab81fc5fa1bee536b28e08df40c5f9371b7b9",
+        "crc32": "db169825",
+        "track_count": 1,
+        "serial": "SLUS-00741",
+        "disc_fp": "f4b0bc36b1be14c66b1041bc79136d0b027cf57646a77cbdc560c7a6ce3fd649"
+      }
+    ]
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x8005BC8C",
+    "text_size": "0x00078800",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 944,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

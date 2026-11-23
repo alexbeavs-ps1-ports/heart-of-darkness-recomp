@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "id": "heart-of-darkness-psx",
+  "name": "Heart of Darkness",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "heart-of-darkness-recomp",
+  "rom_identity": {
+    "crc32": [
+      "2710ecd3",
+      "db169825"
+    ],
+    "md5": [
+      "b436c38977924755b3cc29c45af20204",
+      "6144d1d79507f3fb66ecfc9849ebc8ad"
+    ],
+    "sha1": [
+      "f63c1f4d3afa0fc6bef12a1f5a911b71261cbee9",
+      "02eab81fc5fa1bee536b28e08df40c5f9371b7b9"
+    ],
+    "disc_serials": [
+      "SLUS-00696",
+      "SLUS-00741"
+    ],
+    "sizes": [
+      576879744,
+      691664400
+    ],
+    "filenames": [
+      "Heart of Darkness (USA) (Disc 1).cue",
+      "Heart of Darkness (USA) (Disc 1).bin",
+      "Heart of Darkness (USA) (Disc 2).cue",
+      "Heart of Darkness (USA) (Disc 2).bin"
+    ],
+    "track_counts": [
+      1,
+      1
+    ],
+    "disc_fps": [
+      "89ab8ea041c4fd872b64515465008fa041e525410e271926b7df65d9e950378d",
+      "f4b0bc36b1be14c66b1041bc79136d0b027cf57646a77cbdc560c7a6ce3fd649"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/heart-of-darkness-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "heart-of-darkness-*-windows-x64.zip",
+      "linux-x64": "heart-of-darkness-*-linux-x64.zip",
+      "macos-arm64": "heart-of-darkness-*-macos-arm64.zip",
+      "macos-x64": "heart-of-darkness-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "heart_of_darkness.exe",
+    "linux": "heart_of_darkness",
+    "macos": "heart_of_darkness"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/heart-of-darkness-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
